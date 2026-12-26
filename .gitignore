@@ -1,0 +1,5 @@
+build/
+releases/
+ActorValueGuard.log
+*.tmp
+.vs/
